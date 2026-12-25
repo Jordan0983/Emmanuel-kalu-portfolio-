@@ -6,10 +6,9 @@
 <title>Emmanuel Kalu (Jordon Bow) | Automation and Data Integration Engineer</title>
 <meta name="description" content="Emmanuel Kalu (Jordon Bow) is an automation and data integration engineer. n8n, Make.com and Python automations that keep running. 9 in production. Remote.">
 <meta name="theme-color" content="#D9E2E5">
-<!-- DEPLOY STEP: replace the two URLs below with the live site address, and add an og:image if you make one -->
 <meta property="og:title" content="Emmanuel Kalu (Jordon Bow) | Automation and Data Integration Engineer">
 <meta property="og:description" content="Automations that keep running. 9 in production.">
-<meta property="og:url" content="https://YOUR-LIVE-URL-HERE/">
+<meta property="og:url" content="https://emmykay.netlify.app/">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230E1A20'/%3E%3Cpath d='M16 18h22M16 32h16M16 46h22' stroke='%23D9E2E5' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='46' r='6' fill='%23F2B705'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,7 +48,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:20;height:60px;display:flex;alig
 .links{display:flex;gap:clamp(.9rem,3vw,2rem);font:500 .8rem/1 var(--mono);text-transform:uppercase;letter-spacing:.06em}
 .links a{text-decoration:none;padding:.9rem 0;border-bottom:2px solid transparent}
 .links a:hover{border-color:var(--text-primary)}
-@media (max-width:560px){.brand{font-size:1.2rem}.brand span{display:none}.links{gap:.9rem;font-size:.72rem}}
+@media (max-width:560px){.brand{font-size:1rem}.brand span{display:none}.links a.hide-sm{display:none}.links{gap:.6rem;font-size:.68rem;letter-spacing:.03em}}
 
 /* buttons */
 .btn{display:inline-block;font:600 1rem/1 var(--body);padding:1.05rem 1.6rem;background:var(--accent);color:var(--text-primary);
@@ -251,7 +250,7 @@ footer{padding:2.4rem 5vw 3rem;border-top:2px solid var(--text-primary);display:
 
 <nav aria-label="Primary">
   <a class="brand" href="#top">Emmanuel Kalu<span>(Jordon Bow)</span></a>
-  <div class="links"><a href="#work">Work</a><a href="#method">Method</a><a href="#contact">Contact</a></div>
+  <div class="links"><a href="#work">Work</a><a class="hide-sm" href="#method">Method</a><a href="#stack">Stack</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
 </nav>
 
 <main id="main" tabindex="-1">
@@ -330,7 +329,7 @@ footer{padding:2.4rem 5vw 3rem;border-top:2px solid var(--text-primary);display:
   <div class="work-head">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Run log</p>
     <h2 class="h" id="work-h">Runs I can show you</h2>
-    <p class="lede">Four builds, one habit: watch it after it ships.</p>
+    <p class="lede">Five builds, one habit: watch it after it ships.</p>
   </div>
   <div class="runs">
     <article class="run">
@@ -352,6 +351,11 @@ footer{padding:2.4rem 5vw 3rem;border-top:2px solid var(--text-primary);display:
       <div><h3>Member onboarding bot</h3><span class="tag">Discord bot · Render</span></div>
       <p>A role-based onboarding bot for a community, hosted on Render. I handled scoping, testing, deployment, and customer updates myself.</p>
       <div class="res">Member activation up 25% across 135 members.</div>
+    </article>
+    <article class="run">
+      <div><h3>AI chat on my own site</h3><span class="tag">TypeScript · MCP server · TensorPass AI Connect</span></div>
+      <p>A chat that answers questions about me by calling a small MCP server I wrote, my first. It reads one verified data file, says plainly when it has no evidence for a skill, and has a tool that lists what I have not done. Deployed on Render and Netlify. <a href="https://ai-connectdemo.netlify.app">Try it</a> or <a href="https://github.com/Jordan0983/aiconnect-demo">read the code</a>.</p>
+      <div class="res">15 offline tests passing in CI. Built to learn the stack, no customer yet.</div>
     </article>
   </div>
   <p class="note">Behind these: 9 automations kept alive in production by watching live runs and fixing broken API responses and data formats.</p>
@@ -431,7 +435,7 @@ footer{padding:2.4rem 5vw 3rem;border-top:2px solid var(--text-primary);display:
     <details><summary>How fast can you start?</summary><p>I'm available 30 hours a week, more if needed. Send the process and I'll write back with a scope.</p></details>
     <details><summary>Which tools do you use?</summary><p>n8n first. Make.com and Gumloop too. Python, SQL, and direct API calls when a tool has no connector.</p></details>
     <details><summary>Do I get updates, or do I chase you?</summary><p>You get updates in plain words, from kickoff to the day it's resolved.</p></details>
-    <details><summary>Can I see proof?</summary><p>The four builds above are real. Ask, and I'll walk you through any of them.</p></details>
+    <details><summary>Can I see proof?</summary><p>The builds above are real. Ask, and I'll walk you through any of them. The AI chat is public, so you can try it and read its code yourself.</p></details>
   </div>
 </section>
 
